@@ -14,7 +14,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AppstackSDK",
-            url: "https://github.com/appstack-tech/ios-appstack-sdk/releases/download/4.8.0/AppstackSDK.xcframework.zip",
-            checksum: "0eddfb6b36febbe54828715329d025233b3906e7f569cec0fd8ee18b9154d62d")
+            url: "https://github.com/appstack-tech/ios-appstack-sdk/releases/download/4.9.0/AppstackSDK.xcframework.zip",
+            checksum: "7f6dd8cc5895dc2334316a5132bd505b3ff7f02f67fdda20dd7d9c75535953f6")
     ]
 )
