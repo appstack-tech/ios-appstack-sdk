@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [4.10.0] - 2026-12-02
+
+### Added
+- More accurate install attribution from web links. Attribution matching now uses additional
+  device signals. No setup or code changes are needed.
+
 ## [4.9.0] - 2026-11-30
 
 ### Added
